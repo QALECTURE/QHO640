@@ -1,4 +1,4 @@
-# QHO640 Week 8 | CampusBites Cloud Lab
+# QHO640 Week 8 - Continuation | CampusBites Cloud Lab
 
 **120 minutes | 7 missions | Live coding**
 
